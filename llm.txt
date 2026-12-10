@@ -1,19 +1,20 @@
 # Kaustubh Rathod: Portfolio
 
-> Personal portfolio website of Kaustubh Rathod, a web developer and engineering student based in India. The site shows his work, background and skills, and how to contact him for web design and development projects.
+> Personal portfolio website of Kaustubh Anil Rathod (Kaustubh Rathod), a web developer and Diploma in Computer Science student at PES Polytechnic College in Chhatrapati Sambhajinagar (formerly Aurangabad), Maharashtra, India. The site shares his background, skills, projects and contact details.
 
 Key facts:
 - Name: Kaustubh Rathod
-- Role: Web Developer
-- Location: India
+- Role: Web Developer; Diploma in Computer Science student
+- Location: Chhatrapati Sambhajinagar (formerly Aurangabad), Maharashtra, India
 - Focus: Clean, interactive web experiences, where design, interactivity and performance come together
-- Skills: HTML, CSS, JavaScript, React, Java, Python, Kotlin, C++
+- Skills: HTML, CSS, JavaScript, React, Node.js, SQL, MySQL, Java, Python, Kotlin, C++
+- Android development: Learning Kotlin for Android app development
 - Email: kaustubhrathod12@gmail.com
 - Phone: +91 8983792701
 
 ## Main pages
 
-- [Home](https://kaustubh-rathod-portfolio.vercel.app/index.html): Introduction, short bio, skills and links to his work
+- [Home](https://kaustubh-rathod-portfolio.vercel.app/): Introduction, short bio, skills and links to his work
 - [Work](https://kaustubh-rathod-portfolio.vercel.app/work.html): Selected projects in design and development
 - [About](https://kaustubh-rathod-portfolio.vercel.app/about.html): Background and personal story
 - [Contact](https://kaustubh-rathod-portfolio.vercel.app/contact.html): Email, phone and a form to get in touch about projects
