@@ -524,6 +524,99 @@ body
   color: #5b6cff;
 }
 
+.site-footer {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  padding: 2rem clamp(1.25rem, 5vw, 4rem);
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(115deg, #121212, #070707 72%);
+}
+
+.site-footer::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 8%;
+  width: 35%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #5b6cff, transparent);
+  content: "";
+}
+
+.site-footer-credit p {
+  color: #bdbdbd;
+  font-size: 0.95rem;
+}
+
+.site-footer-credit strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.site-footer-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #858585;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.site-footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+}
+
+.site-footer-contact a {
+  color: #bdbdbd;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.site-footer-contact a:hover {
+  color: #fff;
+}
+
+.site-footer-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  background: #5b6cff;
+  box-shadow: 0 0 28px rgba(91, 108, 255, 0.2);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.site-footer-home:hover {
+  transform: translateY(-2px);
+  background: #4a58e0;
+  box-shadow: 0 0 34px rgba(91, 108, 255, 0.36);
+}
+
+.site-footer-home span {
+  font-size: 1.1rem;
+}
+
+.site-footer a:focus-visible {
+  outline: 2px solid #aeb6ff;
+  outline-offset: 4px;
+}
+
 /* Mobile responsive */
 @media (max-width: 900px) {
   #contact-hero {
@@ -537,6 +630,31 @@ body
   .ct-footer {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr auto;
+  }
+
+  .site-footer-contact {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .site-footer-contact {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .site-footer-home {
+    justify-self: start;
   }
 }
 /* components of page 4 ends*/
